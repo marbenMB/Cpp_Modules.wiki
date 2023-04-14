@@ -252,7 +252,7 @@ There are three ways to define operator overloading:
     - Compile time polymorphism (early binding / static polymorphism) - static in nature
     - Runtime polymorphism (late binding / dynamic polymorphism)
 
-[![polymorphism](https://github.com/qingqingqingli/CPP/blob/main/images/polymorphism.png)](https://github.com/qingqingqingli/CPP/wiki/Module04)
+[![polymorphism](https://github.com/marbenMB/Cpp_Modules/blob/main/src/polymorphism.png)](https://github.com/marbenMB/CPP/wiki/Module04)
 
 ### Virtual functions (virtual keyword)
 
@@ -261,7 +261,7 @@ There are three ways to define operator overloading:
   - Additional memory is required to store the V table, which allows us to dispatch to the correct function
   - Every time when we call a virtual function, we need to go through the V table to determine which function to map to use
 
-[![virtual functions](https://github.com/qingqingqingli/CPP/blob/main/images/virtual_functions.png)](https://github.com/qingqingqingli/CPP/wiki/Module04)
+[![virtual functions](https://github.com/marbenMB/Cpp_Modules/blob/main/src/virtual_functions.png)](https://github.com/marbenMB/CPP/wiki/Module04)
 
 
 ### Interface & pure virtual functions (virtual keyword + "= 0")
